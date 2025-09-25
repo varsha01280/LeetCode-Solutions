@@ -6,8 +6,8 @@ while(x!=0){
      s=s*10+r;
     x=x/10;
 }
-    if(s>INT_MAX||s<INT_MIN){
-        return 0;
-    }
+if(s>INT_MAX||s<INT_MIN){
+return 0;
+}
 return s;
 }
