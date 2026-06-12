@@ -5,6 +5,7 @@ class Solution {
         }
         // return climbStairs(n-1)+climbStairs(n-2);
 
+        // memorization and tabulation are done here 
         int[] dp=new int[n+1];
         Arrays.fill(dp,-1);
         dp[1]=1;
